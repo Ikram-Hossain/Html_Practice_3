@@ -1,0 +1,126 @@
+/* Common CSS start */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.container{
+    width: 1320px;
+    margin: 0 auto;
+}
+
+img{
+    display: block;
+ }
+
+ a{
+    display: inline-block;
+    text-decoration: none;
+ }
+
+
+/* Common CSS END */
+
+/* Menu CSS Start */
+#menu{
+    background-color: #ccc;
+}
+/* Menu CSS END */
+
+
+/* Hero CSS Start */
+#hero{
+    padding: 100px 0;
+    ;
+}
+#hero .main{
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+
+#hero .text{
+width: 40%;;
+}
+
+#hero .text h1{
+    font-size: 50px;
+    color: #333;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    font-family: "Roboto", sans-serif;
+}
+
+#hero .text h2{
+    font-size: 30px;
+    margin: 15px 0;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    display: inline-block;
+    width: auto;
+    letter-spacing: 3px;
+    font-family: "Open Sans", sans-serif;
+}
+
+#hero .text p{
+    font-size: 18px;
+    line-height: 20px;
+    text-align: justify;
+    font-family: "Open Sans", sans-serif;
+}
+
+#hero .text a{
+    background-color: black;
+    color: white;
+    padding: 10px 25px;
+    font-size: 18px;
+    border-radius: 20px;
+    margin-top: 20px;
+    transition: 0.4s;
+    font-family: "Roboto", sans-serif;
+    
+}
+
+#hero .text a:hover{
+    background-color: white;
+    color: black;
+    letter-spacing: 5px;
+}
+
+
+
+
+
+
+
+#hero .image{
+    width: 50%;
+    
+}
+#hero .image img{
+    width: 100%;
+    border-radius: 70px;
+}
+
+/* Hero CSS END */
+
+/* Service CSS Start */
+
+#service .item h2{
+    font-size: 30px;
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    display: inline-block;
+    width: auto;
+    letter-spacing: 3px;
+    font-family: "Open Sans", sans-serif;
+}
+
+
+
+
+/* Service CSS END */
